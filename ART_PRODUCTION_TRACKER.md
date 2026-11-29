@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (46/94 approved)
+## Backgrounds (52/95 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -51,12 +51,13 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] command_study.webp — accepted in art session; upload unverified.
 - [x] northern_training_grounds.webp — user approved PNG; integration unverified.
 - [x] northern_kitchen.webp — user approved PNG; integration unverified.
-- [ ] northern_village.webp
-- [ ] ducal_assembly.webp
-- [ ] northern_refuge.webp
-- [ ] northern_road.webp
-- [ ] northern_stables.webp
+- [x] northern_village.webp — user approved PNG; integration unverified.
+- [x] ducal_assembly.webp — user approved PNG; integration unverified.
+- [x] northern_refuge.webp — user approved PNG; integration unverified.
+- [x] northern_road.webp — user approved PNG; integration unverified.
+- [x] northern_stables.webp — user approved PNG; integration unverified.
 - [ ] northern_chapel.webp
+- [x] northern_chapel_exterior.webp — user approved PNG; additional environment; integration unverified.
 - [ ] northern_infirmary.webp
 - [ ] northern_banquet_hall.webp
 - [ ] northern_terrace.webp
@@ -164,7 +165,7 @@ Global background style: painterly semi-realism, richly detailed drawn manhwa en
 - [ ] ending_good.png
 - [ ] ending_bad.png
 - [ ] ending_horrible.png
-CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 173-art revised scope.
+CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 174-art revised scope.
 ## Local file verification
 User screenshots confirm 9 Vale, 8 shared, and 23 original palace PNG files (including plaza and streets subsequently moved to shared). Actual source files are PNG, not WebP; resolve extensions at integration. Vale bedroom currently named vale_estate_bedroom.png; user advised to rename to vale_bedroom_morning.png. Palace screenshot showed monrose_garden; user advised to rename to moonrose_garden.png. Renames not verified. Final palace pair 4:3 framing requires adjustment.
 ## Integration
