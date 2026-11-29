@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (66/95 approved)
+## Backgrounds (70/95 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -64,7 +64,7 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 ### Tower
 - [x] forbidden_library.webp — user approved PNG; integration unverified.
 - [x] star_observatory.webp — user approved PNG; integration unverified.
-- [x] research_atelier.webp — user approved PNG; integration unverified.
+- [x] research_atelier.webp — artwork approved; missing from local Tower folder screenshot, needs saving; integration unverified.
 - [x] tower_private_quarters.webp — user approved PNG; integration unverified.
 - [x] magical_council_chamber.webp — user approved PNG; integration unverified.
 - [x] arcane_tower_exterior.webp — user approved PNG; integration unverified.
@@ -72,10 +72,10 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] tower_lower_galleries.webp — user approved PNG; integration unverified.
 - [x] tower_instrument_workshop.webp — user approved PNG; integration unverified.
 - [x] tower_lecture_hall.webp — user approved PNG; integration unverified.
-- [ ] tower_clinic.webp
-- [ ] tower_records_office.webp
-- [ ] tower_protected_chamber.webp
-- [ ] star_chamber.webp
+- [x] tower_clinic.webp — user confirmed saved PNG; integration unverified.
+- [x] tower_records_office.webp — user confirmed saved PNG; integration unverified.
+- [x] tower_protected_chamber.webp — user confirmed saved PNG; integration unverified.
+- [x] star_chamber.webp — user confirmed saved PNG; integration unverified.
 ### Sareth
 - [ ] sareth_harbor.webp
 - [ ] ashwind_ship.webp
