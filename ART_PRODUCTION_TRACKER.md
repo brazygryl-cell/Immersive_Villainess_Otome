@@ -64,7 +64,7 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 ### Tower
 - [x] forbidden_library.webp — user approved PNG; integration unverified.
 - [x] star_observatory.webp — user approved PNG; integration unverified.
-- [x] research_atelier.webp — artwork approved; missing from local Tower folder screenshot, needs saving; integration unverified.
+- [x] research_atelier.webp — user confirmed saved in Tower folder; integration unverified.
 - [x] tower_private_quarters.webp — user approved PNG; integration unverified.
 - [x] magical_council_chamber.webp — user approved PNG; integration unverified.
 - [x] arcane_tower_exterior.webp — user approved PNG; integration unverified.
