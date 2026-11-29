@@ -1,14 +1,14 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (3/32 approved)
+## Backgrounds (7/32 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
 - [x] vale_private_study.webp — accepted in production conversation; upload unverified.
-- [ ] vale_entrance_hall.webp
-- [ ] vale_gardens.webp
-- [ ] vale_exterior.webp
-- [ ] vale_dining_room.webp
+- [x] vale_entrance_hall.webp — accepted in art session; upload unverified.
+- [x] vale_gardens.webp — accepted in art session; upload unverified.
+- [x] vale_exterior.webp — accepted in art session; upload unverified.
+- [x] vale_dining_room.webp — accepted in art session; upload unverified.
 - [ ] vale_private_balcony.webp
 ### Palace
 - [ ] palace_reception_hall.webp
@@ -39,6 +39,7 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [ ] unwritten_room.webp
 - [ ] infinite_archive.webp
 - [ ] celestial_sanctuary.webp
+Global background style: painterly semi-realism, richly detailed drawn manhwa environments, realistic architecture and light; avoid photographic look. Vale family spaces refined with restrained plants and occasional Black ancestral portraits; Sera personal spaces more botanical.
 ## NPC sprites (0/39)
 - tessa: [ ] composed; [ ] concerned; [ ] default outfit
 - mira: [ ] gentle; [ ] distressed; [ ] default outfit
