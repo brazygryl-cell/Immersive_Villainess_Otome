@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (22/35 approved)
+## Backgrounds (22/93 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -10,6 +10,14 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] vale_exterior.webp — accepted in art session; upload unverified.
 - [x] vale_dining_room.webp — accepted in art session; upload unverified.
 - [x] vale_private_balcony.webp — approved; purple wisteria accent, visible bedroom and recognizable garden. Upload unverified.
+- [ ] vale_library.webp
+### Shared Capital
+- [ ] capital_flower_market.webp
+- [ ] capital_wheelmaker_workshop.webp
+- [ ] asterian_country_road.webp
+- [ ] carriage_interior.webp
+- [ ] palace_holding_room.webp
+- [ ] palace_conservatory.webp
 ### Palace
 - [x] palace_reception_hall.webp — accepted in art session; upload unverified.
 - [x] moonrose_garden.webp — accepted in art session; upload unverified.
@@ -19,6 +27,20 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] palace_private_quarters.webp — accepted in art session; upload unverified.
 - [x] palace_exterior.webp — accepted in art session; upload unverified.
 - [x] palace_private_terrace.webp — accepted in art session; upload unverified.
+- [ ] imperial_council.webp
+- [ ] capital_hospital.webp
+- [ ] palace_offices.webp
+- [ ] capital_salon.webp
+- [ ] palace_private_dining.webp
+- [ ] palace_kitchen.webp
+- [ ] palace_gallery.webp
+- [ ] capital_streets.webp
+- [ ] capital_dressmaker.webp
+- [ ] imperial_registry.webp
+- [ ] emperor_chamber.webp
+- [ ] imperial_banquet_hall.webp
+- [ ] palace_hearing_room.webp
+- [ ] imperial_council_library.webp
 ### North
 - [x] winter_duchy.webp — approved; fortress bridge and snowy ravine; upload unverified.
 - [x] ducal_reception_hall.webp — approved; original 4:3 framing, integration adjustment pending.
@@ -26,22 +48,60 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] northern_bedchamber.webp — accepted in art session; upload unverified.
 - [x] snowy_courtyard.webp — accepted in art session; upload unverified.
 - [x] command_study.webp — accepted in art session; upload unverified.
+- [ ] northern_training_grounds.webp
+- [ ] northern_kitchen.webp
+- [ ] northern_village.webp
+- [ ] ducal_assembly.webp
+- [ ] northern_refuge.webp
+- [ ] northern_road.webp
+- [ ] northern_stables.webp
+- [ ] northern_chapel.webp
+- [ ] northern_infirmary.webp
+- [ ] northern_banquet_hall.webp
+- [ ] northern_terrace.webp
 ### Tower
 - [ ] forbidden_library.webp
 - [ ] star_observatory.webp
 - [ ] research_atelier.webp
 - [ ] tower_private_quarters.webp
 - [ ] magical_council_chamber.webp
+- [ ] arcane_tower_exterior.webp
+- [ ] arcane_conservatory.webp
+- [ ] tower_lower_galleries.webp
+- [ ] tower_instrument_workshop.webp
+- [ ] tower_lecture_hall.webp
+- [ ] tower_clinic.webp
+- [ ] tower_records_office.webp
+- [ ] tower_protected_chamber.webp
+- [ ] star_chamber.webp
 ### Sareth
 - [ ] sareth_harbor.webp
 - [ ] ashwind_ship.webp
 - [ ] mercenary_camp.webp
 - [ ] sareth_marketplace.webp
 - [ ] countryside_homestead.webp
+- [ ] sareth_house_interior.webp
+- [ ] sareth_house_courtyard.webp
+- [ ] sareth_house_balcony.webp
+- [ ] sareth_guild_hall.webp
+- [ ] sareth_customs_office.webp
+- [ ] ashwind_warehouse.webp
+- [ ] sareth_arbitration_office.webp
+- [ ] sareth_waterfront_dining.webp
+- [ ] sareth_mountain_pass.webp
+- [ ] ashwind_cabin.webp
+- [ ] sareth_rented_room.webp
 ### Meta
 - [ ] unwritten_room.webp
 - [ ] infinite_archive.webp
 - [ ] celestial_sanctuary.webp
+- [ ] margin_market_square.webp
+- [ ] keeper_registry.webp
+- [ ] revision_court.webp
+- [ ] margin_private_garden.webp
+- [ ] margin_dining_room.webp
+- [ ] margin_corridor.webp
+Location audit 2026-11-29: inspected runtime registry of 1,102 scenes and 19 ending records, route-specific scene families and location mentions. Inventory is a consolidated production recommendation, not exhaustive scene-by-scene mapping. Reuse related rooms; distinguish on-screen locations from references only. Existing tower conservatory/exterior, northern chapel/refuge/stables and some transitional environments are proposed coverage, not confirmed mandatory scene backdrops. Keep countryside homestead as proposed art; actual Kael residence is a hill house above harbor. No engine changes. 
 Global background style: painterly semi-realism, richly detailed drawn manhwa environments, realistic architecture and light; avoid photographic look. Vale family spaces refined with restrained plants and occasional Black ancestral portraits; Sera personal spaces more botanical.
 ## NPC sprites (0/39)
 - tessa: [ ] composed; [ ] concerned; [ ] default outfit
@@ -103,7 +163,7 @@ Global background style: painterly semi-realism, richly detailed drawn manhwa en
 - [ ] ending_good.png
 - [ ] ending_bad.png
 - [ ] ending_horrible.png
-CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 111-art baseline.
+CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 172-art revised scope.
 ## Integration
 - [ ] Map additional locations to scenes
 - [ ] Verify files, formats and art registry
