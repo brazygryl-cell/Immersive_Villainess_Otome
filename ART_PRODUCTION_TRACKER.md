@@ -1,0 +1,106 @@
+# Art production tracker — The Villainess's Second Life
+Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
+## Backgrounds (0/30 approved)
+### Vale Estate
+- [ ] vale_bedroom_morning.webp
+- [ ] vale_drawing_room.webp
+- [ ] vale_private_study.webp
+- [ ] vale_entrance_hall.webp
+- [ ] vale_gardens.webp
+- [ ] vale_exterior.webp
+### Palace
+- [ ] palace_reception_hall.webp
+- [ ] moonrose_garden.webp
+- [ ] imperial_ballroom.webp
+- [ ] royal_tribunal.webp
+- [ ] imperial_study.webp
+- [ ] palace_private_quarters.webp
+### North
+- [ ] winter_duchy.webp
+- [ ] ducal_drawing_room.webp
+- [ ] northern_bedchamber.webp
+- [ ] snowy_courtyard.webp
+- [ ] command_study.webp
+### Tower
+- [ ] forbidden_library.webp
+- [ ] star_observatory.webp
+- [ ] research_atelier.webp
+- [ ] tower_private_quarters.webp
+- [ ] magical_council_chamber.webp
+### Sareth
+- [ ] sareth_harbor.webp
+- [ ] ashwind_ship.webp
+- [ ] mercenary_camp.webp
+- [ ] sareth_marketplace.webp
+- [ ] countryside_homestead.webp
+### Meta
+- [ ] unwritten_room.webp
+- [ ] infinite_archive.webp
+- [ ] celestial_sanctuary.webp
+## NPC sprites (0/39)
+- tessa: [ ] composed; [ ] concerned; [ ] default outfit
+- mira: [ ] gentle; [ ] distressed; [ ] default outfit
+- celestine: [ ] polite; [ ] contemptuous; [ ] default outfit
+- halden: [ ] professional; [ ] disapproving; [ ] default outfit
+- merrow: [ ] stern; [ ] suspicious; [ ] default outfit
+- rowan: [ ] stoic; [ ] alarmed; [ ] default outfit
+- maren: [ ] composed; [ ] warm; [ ] default outfit
+- neri: [ ] attentive; [ ] excited; [ ] default outfit
+- vespera: [ ] detached; [ ] disapproving; [ ] default outfit
+- sefa: [ ] relaxed; [ ] amused; [ ] default outfit
+- yara: [ ] professional; [ ] stern; [ ] default outfit
+- archivist: [ ] neutral; [ ] unsettling; [ ] default outfit
+- ione: [ ] serene; [ ] concerned; [ ] default outfit
+## Couple CGs (0/40)
+### cassian
+- [ ] first_dance.png
+- [ ] private_audience.png
+- [ ] first_kiss.png
+- [ ] vulnerability.png
+- [ ] political_union.png
+- [ ] ending_good.png
+- [ ] ending_bad.png
+- [ ] ending_horrible.png
+### elian
+- [ ] winter_encounter.png
+- [ ] fireside.png
+- [ ] first_kiss.png
+- [ ] protective_embrace.png
+- [ ] northern_devotion.png
+- [ ] ending_good.png
+- [ ] ending_bad.png
+- [ ] ending_horrible.png
+### lucien
+- [ ] arcane_study.png
+- [ ] magic_lesson.png
+- [ ] first_kiss.png
+- [ ] immortal_vulnerability.png
+- [ ] celestial_observatory.png
+- [ ] ending_good.png
+- [ ] ending_bad.png
+- [ ] ending_horrible.png
+### kael
+- [ ] shared_journey.png
+- [ ] campfire.png
+- [ ] first_kiss.png
+- [ ] wound_care.png
+- [ ] private_tenderness.png
+- [ ] ending_good.png
+- [ ] ending_bad.png
+- [ ] ending_horrible.png
+### aurelian
+- [ ] archive_encounter.png
+- [ ] celestial_dance.png
+- [ ] first_kiss.png
+- [ ] obsessive_devotion.png
+- [ ] rewritten_world.png
+- [ ] ending_good.png
+- [ ] ending_bad.png
+- [ ] ending_horrible.png
+CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 109-art baseline.
+## Integration
+- [ ] Map additional locations to scenes
+- [ ] Verify files, formats and art registry
+- [ ] CG gallery and persistent unlocks
+- [ ] CG transitions
+- [ ] Final route and visual tests
