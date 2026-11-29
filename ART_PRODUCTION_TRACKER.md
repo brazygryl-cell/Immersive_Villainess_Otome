@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (58/95 approved)
+## Backgrounds (60/95 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -63,8 +63,8 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] northern_terrace.webp — user confirmed saved PNG; integration unverified.
 ### Tower
 - [x] forbidden_library.webp — user approved PNG; integration unverified.
-- [ ] star_observatory.webp
-- [ ] research_atelier.webp
+- [x] star_observatory.webp — user approved PNG; integration unverified.
+- [x] research_atelier.webp — user approved PNG; integration unverified.
 - [ ] tower_private_quarters.webp
 - [ ] magical_council_chamber.webp
 - [x] arcane_tower_exterior.webp — user approved PNG; integration unverified.
