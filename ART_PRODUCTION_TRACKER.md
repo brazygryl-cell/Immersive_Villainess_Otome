@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (70/95 approved)
+## Backgrounds (87/96 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -77,22 +77,24 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] tower_protected_chamber.webp — user confirmed saved PNG; integration unverified.
 - [x] star_chamber.webp — user confirmed saved PNG; integration unverified.
 ### Sareth
-- [ ] sareth_harbor.webp
-- [ ] ashwind_ship.webp
-- [ ] mercenary_camp.webp
-- [ ] sareth_marketplace.webp
-- [ ] countryside_homestead.webp
-- [ ] sareth_house_interior.webp
-- [ ] sareth_house_courtyard.webp
-- [ ] sareth_house_balcony.webp
-- [ ] sareth_guild_hall.webp
-- [ ] sareth_customs_office.webp
-- [ ] ashwind_warehouse.webp
-- [ ] sareth_arbitration_office.webp
-- [ ] sareth_waterfront_dining.webp
-- [ ] sareth_mountain_pass.webp
-- [ ] ashwind_cabin.webp
-- [ ] sareth_rented_room.webp
+- [x] sareth_harbor.webp — user confirmed saved PNG; integration unverified.
+- [x] ashwind_ship.webp — user confirmed saved PNG; integration unverified.
+- [x] mercenary_camp.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_marketplace.webp — user confirmed saved PNG; integration unverified.
+- [x] countryside_homestead.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_house_interior.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_house_courtyard.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_house_balcony.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_guild_hall.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_customs_office.webp — user confirmed saved PNG; integration unverified.
+- [x] ashwind_warehouse.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_arbitration_office.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_waterfront_dining.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_mountain_pass.webp — user confirmed saved PNG; integration unverified.
+- [x] ashwind_cabin.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_rented_room.webp — user confirmed saved PNG; integration unverified.
+- [x] sareth_village.webp — additional approved PNG; integration unverified.
+
 ### Meta
 - [ ] unwritten_room.webp
 - [ ] infinite_archive.webp
@@ -169,6 +171,7 @@ CG moments are proposals; reconcile against actual scene IDs and existing manife
 ## Local file verification
 User screenshots confirm 9 Vale, 8 shared, and 23 original palace PNG files (including plaza and streets subsequently moved to shared). Actual source files are PNG, not WebP; resolve extensions at integration. Vale bedroom currently named vale_estate_bedroom.png; user advised to rename to vale_bedroom_morning.png. Palace screenshot showed monrose_garden; user advised to rename to moonrose_garden.png. Renames not verified. Final palace pair 4:3 framing requires adjustment.
 Northern folder screenshot confirms all 18 PNG files present; northern_stabled.png should be renamed northern_stables.png; rename unverified.
+Sareth folder screenshot confirms 17 PNG files; rename Sunset Mercenary Camp by the Sea to mercenary_camp, golden_hour_village_market to sareth_village, and sunlit_mediterranean_market to sareth_marketplace. Renames unverified.
 ## Integration
 - [ ] Map additional locations to scenes
 - [ ] Verify files, formats and art registry
