@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (22/93 approved)
+## Backgrounds (31/94 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -10,14 +10,16 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] vale_exterior.webp — accepted in art session; upload unverified.
 - [x] vale_dining_room.webp — accepted in art session; upload unverified.
 - [x] vale_private_balcony.webp — approved; purple wisteria accent, visible bedroom and recognizable garden. Upload unverified.
-- [ ] vale_library.webp
+- [x] vale_library.webp — accepted; upload/integration unverified.
 ### Shared Capital
-- [ ] capital_flower_market.webp
-- [ ] capital_wheelmaker_workshop.webp
-- [ ] asterian_country_road.webp
-- [ ] carriage_interior.webp
-- [ ] palace_holding_room.webp
-- [ ] palace_conservatory.webp
+- [x] capital_streets.webp — accepted; moved to shared inventory.
+- [x] capital_plaza.webp — accepted; additional shared environment.
+- [x] capital_flower_market.webp — accepted; upload/integration unverified.
+- [x] capital_wheelmaker_workshop.webp — accepted; upload/integration unverified.
+- [x] asterian_country_road.webp — accepted; upload/integration unverified.
+- [x] carriage_interior.webp — accepted; upload/integration unverified.
+- [x] palace_holding_room.webp — accepted; upload/integration unverified.
+- [x] palace_conservatory.webp — accepted; upload/integration unverified.
 ### Palace
 - [x] palace_reception_hall.webp — accepted in art session; upload unverified.
 - [x] moonrose_garden.webp — accepted in art session; upload unverified.
@@ -34,13 +36,12 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [ ] palace_private_dining.webp
 - [ ] palace_kitchen.webp
 - [ ] palace_gallery.webp
-- [ ] capital_streets.webp
 - [ ] capital_dressmaker.webp
 - [ ] imperial_registry.webp
 - [ ] emperor_chamber.webp
 - [ ] imperial_banquet_hall.webp
 - [ ] palace_hearing_room.webp
-- [ ] imperial_council_library.webp
+- [ ] imperial_council_library.webp — generated candidate; approval unconfirmed.
 ### North
 - [x] winter_duchy.webp — approved; fortress bridge and snowy ravine; upload unverified.
 - [x] ducal_reception_hall.webp — approved; original 4:3 framing, integration adjustment pending.
@@ -163,7 +164,7 @@ Global background style: painterly semi-realism, richly detailed drawn manhwa en
 - [ ] ending_good.png
 - [ ] ending_bad.png
 - [ ] ending_horrible.png
-CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 172-art revised scope.
+CG moments are proposals; reconcile against actual scene IDs and existing manifest before generation. Existing shared event CGs also need reconciliation; not included in 173-art revised scope.
 ## Integration
 - [ ] Map additional locations to scenes
 - [ ] Verify files, formats and art registry
