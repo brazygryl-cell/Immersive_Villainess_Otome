@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (9/34 approved)
+## Backgrounds (22/35 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -11,20 +11,21 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] vale_dining_room.webp — accepted in art session; upload unverified.
 - [x] vale_private_balcony.webp — approved; purple wisteria accent, visible bedroom and recognizable garden. Upload unverified.
 ### Palace
-- [ ] palace_reception_hall.webp
-- [ ] moonrose_garden.webp
+- [x] palace_reception_hall.webp — accepted in art session; upload unverified.
+- [x] moonrose_garden.webp — accepted in art session; upload unverified.
 - [x] imperial_ballroom.webp — approved; upload unverified.
-- [ ] royal_tribunal.webp
-- [ ] imperial_study.webp
-- [ ] palace_private_quarters.webp
-- [ ] palace_exterior.webp
-- [ ] palace_private_terrace.webp
+- [x] royal_tribunal.webp — accepted in art session; upload unverified.
+- [x] imperial_study.webp — accepted in art session; upload unverified.
+- [x] palace_private_quarters.webp — accepted in art session; upload unverified.
+- [x] palace_exterior.webp — accepted in art session; upload unverified.
+- [x] palace_private_terrace.webp — accepted in art session; upload unverified.
 ### North
-- [ ] winter_duchy.webp
-- [ ] ducal_drawing_room.webp
-- [ ] northern_bedchamber.webp
-- [ ] snowy_courtyard.webp
-- [ ] command_study.webp
+- [x] winter_duchy.webp — approved; fortress bridge and snowy ravine; upload unverified.
+- [x] ducal_reception_hall.webp — approved; original 4:3 framing, integration adjustment pending.
+- [x] ducal_drawing_room.webp — accepted in art session; upload unverified.
+- [x] northern_bedchamber.webp — accepted in art session; upload unverified.
+- [x] snowy_courtyard.webp — accepted in art session; upload unverified.
+- [x] command_study.webp — accepted in art session; upload unverified.
 ### Tower
 - [ ] forbidden_library.webp
 - [ ] star_observatory.webp
