@@ -1,6 +1,6 @@
 # Art production tracker — The Villainess's Second Life
 Baseline: 2026-11-29. Target: winter break. Update only when user accepts an asset; generated is not necessarily approved, uploaded or integrated. User reports revised Sera wardrobe and five LI sets complete. 13 NPC reference sheets complete. No NPC gameplay sprites, backgrounds or CGs approved at baseline. Keep spoilers out of user-facing progress summaries. 
-## Backgrounds (87/96 approved)
+## Backgrounds (96/96 approved)
 ### Vale Estate
 - [x] vale_bedroom_morning.webp — approved 2026-11-29; sapphire blue, botanical greens, ivory, antique gold, abundant plants and sunlight; definitive estate palette. Upload/integration not verified.
 - [x] vale_drawing_room.webp — revised Black ancestral portrait; accepted in production conversation; upload unverified.
@@ -96,15 +96,15 @@ Baseline: 2026-11-29. Target: winter break. Update only when user accepts an ass
 - [x] sareth_village.webp — additional approved PNG; integration unverified.
 
 ### Meta
-- [ ] unwritten_room.webp
-- [ ] infinite_archive.webp
-- [ ] celestial_sanctuary.webp
-- [ ] margin_market_square.webp
-- [ ] keeper_registry.webp
-- [ ] revision_court.webp
-- [ ] margin_private_garden.webp
-- [ ] margin_dining_room.webp
-- [ ] margin_corridor.webp
+- [x] unwritten_room.webp — user confirmed PNG; integration unverified.
+- [x] infinite_archive.webp — user confirmed PNG; integration unverified.
+- [x] celestial_sanctuary.webp — user confirmed PNG; integration unverified.
+- [x] margin_market_square.webp — user confirmed PNG; integration unverified.
+- [x] keeper_registry.webp — user confirmed PNG; integration unverified.
+- [x] revision_court.webp — user confirmed PNG; integration unverified.
+- [x] margin_private_garden.webp — user confirmed PNG; integration unverified.
+- [x] margin_dining_room.webp — user confirmed PNG; integration unverified.
+- [x] margin_corridor.webp — user confirmed PNG; integration unverified.
 Location audit 2026-11-29: inspected runtime registry of 1,102 scenes and 19 ending records, route-specific scene families and location mentions. Inventory is a consolidated production recommendation, not exhaustive scene-by-scene mapping. Reuse related rooms; distinguish on-screen locations from references only. Existing tower conservatory/exterior, northern chapel/refuge/stables and some transitional environments are proposed coverage, not confirmed mandatory scene backdrops. Keep countryside homestead as proposed art; actual Kael residence is a hill house above harbor. No engine changes. 
 Global background style: painterly semi-realism, richly detailed drawn manhwa environments, realistic architecture and light; avoid photographic look. Vale family spaces refined with restrained plants and occasional Black ancestral portraits; Sera personal spaces more botanical.
 ## NPC sprites (0/39)
